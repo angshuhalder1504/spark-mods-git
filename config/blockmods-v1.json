@@ -1,0 +1,10 @@
+{
+  "code": 1,
+  "message": "SUCCESS",
+  "data": {
+    "cdnUrl": "http://77.90.25.133:9090/",
+    "apiUrl": "http://game.vukz.lol:3001/",
+    "dispUrl": "http://77.90.25.133:7555/",
+    "region": 1001
+  }
+}

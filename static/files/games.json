@@ -1,0 +1,98 @@
+[
+    {
+        "gameId": "g1001",
+        "gameTitle": "Survival Games",
+        "gameCoverPic": "https://localhost:3000/dataweb/survival_games_cover.png",
+        "visitorEnter":  7,
+        "praiseNumber": 34,
+        "gameTypes": ["ACT", "ADV"]
+    },
+    {
+        "gameId": "g1002",
+        "gameTitle": "Skywars",
+        "gameCoverPic": "https://localhost:3000/dataweb/sky_royale_cover.png",
+        "visitorEnter": 0,
+        "praiseNumber": 0,
+        "gameTypes": ["ACT", "ADV"]
+    },
+    {
+        "gameId": "g1003",
+        "gameTitle": "Bed Wars",
+        "gameCoverPic": "https://localhost:3000/dataweb/bedwar_cover.png",
+        "visitorEnter": 0,
+        "praiseNumber": 0,
+        "gameTypes": ["SIM", "AVG"]
+    },
+    {
+        "gameId": "g1004",
+        "gameTitle": "Jail Break",
+        "gameCoverPic": "https://localhost:3000/dataweb/jailbreak_cover.png",
+        "visitorEnter": 0,
+        "praiseNumber": 0,
+        "gameTypes": ["RP", "ACT"]
+    },
+    {
+        "gameId": "g1005",
+        "gameTitle": "Build Battle",
+        "gameCoverPic": "https://localhost:3000/dataweb/build_battle_cover.png",
+        "visitorEnter": 0,
+        "praiseNumber": 0,
+        "gameTypes": ["ADV"]
+    },
+    {
+        "gameId": "g1006",
+        "gameTitle": "Lucky Block Skywars",
+        "gameCoverPic": "https://localhost:3000/dataweb/lucky_skywar_cover",
+        "visitorEnter": 0,
+        "praiseNumber": 0,
+        "gameTypes": ["ACT", "ADV"]
+    },
+    {
+        "gameId": "g1007",
+        "gameTitle": "Sky Royale",
+        "gameCoverPic": "https://localhost:3000/dataweb/snowball_battle_cover.png",
+        "visitorEnter": 0,
+        "praiseNumber": 0,
+        "gameTypes": ["ACT", "ADV"]
+    },
+    {
+        "gameId": "g1008",
+        "gameTitle": "Mini Town",
+        "gameCoverPic": "https://localhost:3000/dataweb/minitown_cover.png",
+        "visitorEnter": 0,
+        "praiseNumber": 0,
+        "gameTypes": ["RPG", "SIM"]
+    },
+    {
+        "gameId": "g1009",
+        "gameTitle": "Egg Wars",
+        "gameCoverPic": "https://localhost:3000/dataweb/eggwar_cover.png",
+        "visitorEnter": 0,
+        "praiseNumber": 0,
+        "gameTypes": ["PVP"]
+    },
+    {
+        "gameId": "g1010",
+        "gameTitle": "Snowball Battle",
+        "gameCoverPic": "https://localhost:3000/dataweb/snowball_battle_cover.png",
+        "visitorEnter": 0,
+        "praiseNumber": 0,
+        "gameTypes": ["ACT", "ADV"]
+    },
+    {
+        "gameId": "g1011",
+        "gameTitle": "Zombie Infecting",
+        "gameCoverPic": "https://localhost:3000/dataweb/zombie_infecting_cover.png",
+        "visitorEnter": 0,
+        "praiseNumber": 0,
+        "gameTypes": ["ACT", "ADV"]
+    },
+    {
+        "gameId": "g1012",
+        "gameTitle": "Bird Simulator",
+        "gameCoverPic": "https://localhost:3000/dataweb/bird_simulator_cover.png",
+        "visitorEnter": 0,
+        "praiseNumber": 0,
+        "gameTypes": ["SIM"]
+    }
+]

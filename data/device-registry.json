@@ -1,0 +1,35 @@
+{
+  "users": {
+    "16": {
+      "deviceIds": [
+        "d0da1cb7cc7ab2a7"
+      ],
+      "fingerprints": [
+        "bmg-device-id:d0da1cb7cc7ab2a7",
+        "d0da1cb7cc7ab2a7",
+        "deviceId:d0da1cb7cc7ab2a7"
+      ],
+      "fields": {
+        "bmg-device-id": "d0da1cb7cc7ab2a7",
+        "deviceId": "d0da1cb7cc7ab2a7"
+      },
+      "lastSeen": 1797164157031,
+      "meta": {
+        "ip": "127.0.0.1",
+        "userAgent": "okhttp/3.12.0",
+        "at": 1797164157028
+      }
+    }
+  },
+  "byFingerprint": {
+    "bmg-device-id:d0da1cb7cc7ab2a7": [
+      "16"
+    ],
+    "d0da1cb7cc7ab2a7": [
+      "16"
+    ],
+    "deviceId:d0da1cb7cc7ab2a7": [
+      "16"
+    ]
+  }
+}

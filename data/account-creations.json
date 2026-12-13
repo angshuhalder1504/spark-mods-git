@@ -1,0 +1,26 @@
+{
+  "events": [
+    {
+      "userId": "16",
+      "at": 1797152612386,
+      "fingerprints": [
+        "bmg-device-id:d0da1cb7cc7ab2a7",
+        "d0da1cb7cc7ab2a7"
+      ]
+    }
+  ],
+  "byFingerprint": {
+    "bmg-device-id:d0da1cb7cc7ab2a7": [
+      {
+        "userId": "16",
+        "at": 1797152612386
+      }
+    ],
+    "d0da1cb7cc7ab2a7": [
+      {
+        "userId": "16",
+        "at": 1797152612386
+      }
+    ]
+  }
+}
