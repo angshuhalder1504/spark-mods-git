@@ -2,14 +2,16 @@ const fs = require('fs');
 const path = require('path');
 const chalk = require('chalk');
 
-// Make sure logs folder exists
-const logsDir = path.join(__dirname, 'logs');
-if (!fs.existsSync(logsDir)) {
-  fs.mkdirSync(logsDir);
-}
+// Vercel filesystem is read-only; use console logging there
+let logStream = null;
 
-// Prepare file stream for saving logs
-const logStream = fs.createWriteStream(path.join(logsDir, 'server.log'), { flags: 'a' });
+if (!process.env.VERCEL) {
+  const logsDir = path.join(__dirname, 'logs');
+  if (!fs.existsSync(logsDir)) {
+    fs.mkdirSync(logsDir);
+  }
+  logStream = fs.createWriteStream(path.join(logsDir, 'server.log'), { flags: 'a' });
+}
 
 const methodColors = {
   GET: chalk.bold.green,
