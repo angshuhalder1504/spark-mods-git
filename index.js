@@ -32,8 +32,8 @@ const rootRouter = require("./route/root");
 const stubsRouter = require("./route/stubs");
 const charmingtownRouter = require("./route/charmingtown");
 
-const { mountAdminRoutes } = require("../aio-game-api/adminRoutes");
-const { mountAioGameRoutes, initAioGame } = require("../aio-game-api/gameRoutes");
+const { mountAdminRoutes } = require("./aio-game-api/adminRoutes");
+const { mountAioGameRoutes, initAioGame } = require("./aio-game-api/gameRoutes");
 const { normalizeImageFields } = require("./lib/cdnUrl");
 const banRouter = require("./route/ban");
 const { banMiddleware } = require("./lib/banMiddleware");
