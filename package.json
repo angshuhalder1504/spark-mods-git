@@ -20,6 +20,7 @@
     "fs": "^0.0.1-security",
     "ip-range-check": "^0.2.0",
     "mongoose": "^8.13.2",
+    "mysql2": "^3.26.6",
     "node-fetch": "^3.3.2",
     "nodemailer": "^6.10.1",
     "on-finished": "^2.4.1",
