@@ -14,12 +14,16 @@ const pool = mysql.createPool({
   queueLimit: 0,
 });
 
-const redisClient = createClient({
-  socket: {
-    host: process.env.REDIS_HOST || '127.0.0.1',
-    port: Number(process.env.REDIS_PORT || 6379),
-  },
-});
+const redisClient = createClient(
+  process.env.REDIS_URL
+    ? { url: process.env.REDIS_URL }
+    : {
+        socket: {
+          host: process.env.REDIS_HOST || '127.0.0.1',
+          port: Number(process.env.REDIS_PORT || 6379),
+        },
+      }
+);
 
 redisClient.on('error', (err) => console.error('[AIO] Redis error:', err.message));
 redisClient.on('ready', () => console.log('[AIO] Redis connected'));
