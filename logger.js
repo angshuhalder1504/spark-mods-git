@@ -46,7 +46,7 @@ function log(method = 'INFO', message = '') {
 
   // Save plain version to file
   const fileOutput = `${now} [${method}] ${message}\n`;
-  logStream.write(fileOutput);
+  if (logStream) logStream.write(fileOutput);
 }
 
 async function startupSequence() {
