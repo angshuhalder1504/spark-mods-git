@@ -161,6 +161,31 @@ app.use('/static', (req, res) => {
 
 // === Spark GO Root === \\
 
+
+app.get("/redis-check", async (req, res) => {
+  const url = process.env.REDIS_URL;
+  if (!url) return res.json({ configured: false });
+
+  const { createClient } = require("redis");
+  const client = createClient({ url });
+
+  client.on("error", () => {});
+
+  try {
+    await client.connect();
+    const ping = await client.ping();
+    res.json({ configured: true, connected: true, ping });
+  } catch (e) {
+    res.json({
+      configured: true,
+      connected: false,
+      error: e.code || e.message
+    });
+  } finally {
+    if (client.isOpen) await client.destroy();
+  }
+});
+
 app.get("/", (req, res) => {
   res.type("text/plain").send("Spark GO Working 🚀");
 });
