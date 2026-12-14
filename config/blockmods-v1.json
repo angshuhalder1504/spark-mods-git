@@ -6,5 +6,6 @@
     "apiUrl": "http://game.vukz.lol:3001/",
     "dispUrl": "http://77.90.25.133:7555/",
     "region": 1001
-  }
+  },
+  "apiUrl": "https://spark-mods-api.vercel.app/"
 }
