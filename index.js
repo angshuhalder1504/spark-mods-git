@@ -182,7 +182,7 @@ app.get("/redis-check", async (req, res) => {
       error: e.code || e.message
     });
   } finally {
-    if (client.isOpen) await client.destroy();
+    if (client.isOpen) await client.quit();
   }
 });
 
